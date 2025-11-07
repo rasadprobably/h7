@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ink: AI Co-founder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              mono: ['Fira Code', 'monospace'],
+            },
+            colors: {
+              'primary': 'var(--ink-primary)',
+              'primary-focus': 'var(--ink-primary-focus)',
+              'bg-dark': 'var(--ink-bg-dark)',
+              'bg-light': 'var(--ink-bg-light)',
+              'bg-lighter': 'var(--ink-bg-lighter)',
+              'border': 'var(--ink-border)',
+              'text-primary': 'var(--ink-text-primary)',
+              'text-secondary': 'var(--ink-text-secondary)',
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-in-out',
+              'slide-in-up': 'slideInUp 0.5s ease-out forwards',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: 0 },
+                '100%': { opacity: 1 },
+              },
+              slideInUp: {
+                '0%': { opacity: 0, transform: 'translateY(20px)' },
+                '100%': { opacity: 1, transform: 'translateY(0)' },
+              },
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      :root {
+        --ink-primary: #6366F1; /* Indigo 500 */
+        --ink-primary-focus: #4F46E5; /* Indigo 600 */
+        --ink-bg-dark: #030107;
+        --ink-bg-light: #0c091e;
+        --ink-bg-lighter: #0d0a1f;
+        --ink-border: #2a2f45;
+        --ink-text-primary: #e0e0e0; /* Slightly brighter for better contrast */
+        --ink-text-secondary: #8b949e; /* Grayer Text */
+      }
+      body {
+        background-color: var(--ink-bg-dark);
+        color: var(--ink-text-primary);
+        font-family: 'Inter', sans-serif;
+      }
+      /* Custom Scrollbar for Webkit browsers */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--ink-bg-dark);
+      }
+      ::-webkit-scrollbar-thumb {
+        background-color: var(--ink-border);
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background-color: #4b5563;
+      }
+      .prose-invert code::before, .prose-invert code::after {
+        content: "" !important;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "react-markdown": "https://aistudiocdn.com/react-markdown@^10.1.0",
+    "vite": "https://aistudiocdn.com/vite@^7.2.1",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.0",
+    "remark-gfm": "https://aistudiocdn.com/remark-gfm@^4.0.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
